@@ -25,3 +25,6 @@ Naudojami **autorės sukurti sintetiniai duomenys**, modeliuoti pagal realistiš
 
 ## Failai
 - `powerbi/baldu_imones_darbuotoju_analize.pbix` – pagrindinė Power BI ataskaita
+
+## Papildoma medžiaga
+- `baldu_imones_darbuotoju_analize.pdf` – vizualinė Power BI ataskaitos peržiūra (eksportas į PDF)
