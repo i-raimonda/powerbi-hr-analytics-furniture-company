@@ -1,0 +1,12 @@
+# Power BI
+*.pbi*
+*.pbip
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: large files cache
+*.tmp
